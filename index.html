@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Timetable</title>
+
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+    >
+
+    <style>
+        body {
+            background-color: #f4f7fc;
+            font-family: Arial, sans-serif;
+        }
+
+        .navbar {
+            background-color: #212529;
+        }
+
+        .page-header {
+            background: linear-gradient(135deg, #0d6efd, #6610f2);
+            color: white;
+            padding: 35px 15px;
+            border-radius: 12px;
+        }
+
+        .section-title {
+            color: #0d6efd;
+            font-weight: bold;
+        }
+
+        .table th,
+        .table td {
+            vertical-align: middle;
+        }
+
+        .timetable thead th,
+        .timetable tbody th {
+            background-color: #f2dede;
+        }
+
+        .free-slot {
+            background-color: #dff0d8 !important;
+        }
+
+        .lunch {
+            background-color: #ffc107 !important;
+            font-weight: bold;
+            color: #212529;
+        }
+
+        .subjects thead th {
+            background-color: #d9edf7;
+        }
+
+        footer {
+            background-color: #212529;
+            color: white;
+            padding: 20px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#home">Student Timetable</a>
+
+            <button
+                class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarMenu"
+                aria-controls="navbarMenu"
+                aria-expanded="false"
+                aria-label="Toggle navigation"
+            >
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarMenu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#timetable">Timetable</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#subjects">Subjects</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container my-4" id="home">
+        <header class="page-header text-center mb-4">
+          
+        
+               <img src="Dribble/logo.png"
+     class="img-fluid mb-3"
+     alt="College logo"
+     style="max-height: 120px;">
+
+            <h2 class="fw-bold">SLOT TIME TABLE</h2>
+            <h5>TAMILSELVI S-26016264</h5>
+            <p class="mb-0">Academic Weekly Schedule</p>
+        </header>
+
+        <section id="timetable" class="mb-5">
+            <h3 class="section-title text-center mb-3">Weekly Timetable</h3>
+
+            <div class="card shadow-sm">
+                <div class="card-body table-responsive">
+                    <table class="table table-bordered text-center timetable">
+                        <thead>
+                            <tr>
+                                <th>Day/Time</th>
+                                <th>Monday</th>
+                                <th>Tuesday</th>
+                                <th>Wednesday</th>
+                                <th>Thursday</th>
+                                <th>Friday</th>
+                                <th>Saturday</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <th>8.00 - 9.30</th>
+                                <td class="free-slot">FREE SLOT</td>
+                                <td>FWAD</td>
+                                <td>PYTHON</td>
+                                <td class="free-slot">FREE SLOT</td>
+                                <td>STATISTICS</td>
+                                <td>EDM</td>
+                            </tr>
+                            <tr>
+                                <th>9.45 - 11.15</th>
+                                <td>FWAD</td>
+                                <td>GER</td>
+                                <td class="free-slot">FREE SLOT</td>
+                                <td>STATISTICS</td>
+                                <td class="free-slot">FREE SLOT</td>
+                                <td>EDM</td>
+                            </tr>
+                            <tr>
+                                <th>11.15 - 1.15</th>
+                                <td colspan="6" class="lunch">LUNCH</td>
+                            </tr>
+                            <tr>
+                                <th>1.15 - 2.45</th>
+                                <td class="free-slot">FREE SLOT</td>
+                                <td>FWAD</td>
+                                <td>PYTHON</td>
+                                <td class="free-slot">FREE SLOT</td>
+                                <td>GER</td>
+                                <td>CDS</td>
+                            </tr>
+                            <tr>
+                                <th>3.00 - 4.30</th>
+                                <td>EMPD</td>
+                                <td>EDM</td>
+                                <td>PYTHON</td>
+                                <td>GER</td>
+                                <td>PYTHON</td>
+                                <td>EMPD</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <section id="subjects" class="mb-5">
+            <h3 class="section-title text-center mb-3">Subject Details</h3>
+
+            <div class="card shadow-sm">
+                <div class="card-body table-responsive">
+                    <table class="table table-bordered text-center subjects">
+                        <thead>
+                            <tr>
+                                <th>S.NO.</th>
+                                <th>SUBJECT CODE</th>
+                                <th>SUBJECT NAME</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>1</td>
+                                <td>4S3-1</td>
+                                <td>PYTHON PROGRAMMING</td>
+                            </tr>
+                            <tr>
+                                <td>2</td>
+                                <td>4V1-2</td>
+                                <td>COMMUNICATION ENGLISH</td>
+                            </tr>
+                            <tr>
+                                <td>3</td>
+                                <td>4I3-1</td>
+                                <td>INTRODUCTION TO MACHINE LEARNING</td>
+                            </tr>
+                            <tr>
+                                <td>4</td>
+                                <td>4L1-1</td>
+                                <td>FUNDAMENTALS OF C PROGRAMMING</td>
+                            </tr>
+                            <tr>
+                                <td>5</td>
+                                <td>4M3-1</td>
+                                <td>STATISTICS AND NUMERICAL METHODS</td>
+                            </tr>
+                            <tr>
+                                <td>6</td>
+                                <td>6J1-1</td>
+                                <td>FUNDAMENTALS OF WEB APPLICATION DEVELOPMENT</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="text-center">
+        <div class="container">
+            <h5>Student Timetable</h5>
+            <p class="mb-1">Designed using HTML, CSS and Bootstrap 5</p>
+            <p class="mb-0">&copy; 2026 Student Timetable. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
